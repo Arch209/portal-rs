@@ -991,8 +991,8 @@
         icon: 'hard-drive',
         iconBg: 'bg-gradient-to-br from-teal-500 to-cyan-600',
         description: 'Repositori terpusat dokumen scan berkapasitas besar RS Cikarang Medika. Wajib mengaktifkan Radmin VPN sebelum membuka.',
-        pathInfo: '26.101.65.134',
-        docUrl: '26.101.65.134',
+        pathInfo: 'http://26.101.65.134/login?redirect=/files/',
+        docUrl: 'http://26.101.65.134/login?redirect=/files/',
         requiresRadmin: true
       }
     ];
@@ -1720,7 +1720,7 @@
     }
 
     async function renderNasWorkspace() {
-      const targetUrl = '26.101.65.134';
+      const targetUrl = 'http://26.101.65.134/login?redirect=/files/';
 
       workspaceEl.innerHTML = `<div class="glass-card no-lift rounded-3xl p-10 text-center"><div class="w-12 h-12 rounded-2xl bg-teal-500/15 text-teal-600 flex items-center justify-center mx-auto mb-3 animate-pulse"><i data-lucide="wifi" class="w-6 h-6"></i></div><h3 class="text-base font-bold" style="color: var(--text-primary)">Menghubungkan ke File Server RS...</h3><p class="text-xs mt-1" style="color: var(--text-muted)">Memeriksa koneksi jaringan Radmin VPN (26.101.65.134:8080)...</p></div>`;
       lucide.createIcons();
